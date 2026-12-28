@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "protocol": "patch-passport:v1",
+  "network": "testnet",
+  "release": "night-market-042",
+  "filename": "night-market-042.patch",
+  "digest": "0d88d2aa5712d24e20e1a3a11dd84f401864566bfbe1ed61eedb5cbaaaa21fac",
+  "roles": {
+    "studio": {
+      "account": "GCT2PURSOQQWTKGI7OASJC3ULN34Y2LII2OTDDS7BMJAYT2E6OJF6O2A",
+      "tx": "badcc10a31c8dbd4724df50ec000665abdab961807035fc20686c2a29d61689f"
+    },
+    "tester": {
+      "account": "GBKSDKYPDCZL5SW7XWFU7653TWSH2CEMOGLWLL7UIW6Y3ASFVCI7ELZO",
+      "tx": "2f161fdc9b5444993609b3e008856deb4356a88ae705583346e49dccee695d7d"
+    }
+  }
+}
