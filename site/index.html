@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://horizon-testnet.stellar.org; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Check that your game patch is the exact one stamped by both release roles. Stellar Testnet. Local hashing. No upload.">
+  <title>Patch Passport · Stellar Testnet</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#lab">Skip to verifier</a>
+  <header class="top wrap">
+    <a class="brand" href="./" aria-label="Patch Passport home"><img src="./mark.svg" width="38" height="38" alt=""><span>Patch Passport<small>RELEASE INTEGRITY DESK</small></span></a>
+    <div class="top-right"><a href="#protocol">How it works</a><span class="testnet"><i></i> Stellar Testnet</span></div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <p class="eyebrow"><span>01</span> RELEASE CONTROL · INDIE GAME DEMO</p>
+        <h1 id="headline">Same name.<br><em>Different patch.</em></h1>
+        <p>A patch was re-exported after review. The filename stayed the same, but one byte changed. Check which copy the studio and tester actually stamped.</p>
+        <a class="jump" href="#lab">Check the two copies <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <svg viewBox="0 0 440 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" stroke="#4d5744" stroke-width="1"/></pattern><filter id="shadow"><feDropShadow dx="0" dy="9" stdDeviation="8" flood-opacity=".2"/></filter></defs>
+          <path d="M0 10H440V300H0z" fill="url(#grid)" opacity=".65"/>
+          <circle cx="245" cy="149" r="142" stroke="#697853" stroke-dasharray="3 8"/>
+          <circle cx="245" cy="149" r="109" stroke="#576845"/>
+          <path d="M18 155h62m-30-30v60m322-126h46m-23-23v46M383 251h31m-15-15v30" stroke="#a4b386" stroke-width="1" opacity=".7"/>
+          <g transform="translate(109 37) rotate(-12 103 109)" filter="url(#shadow)">
+            <rect x="0" y="0" width="204" height="218" rx="16" fill="#172d26" stroke="#bfce82" stroke-width="2"/>
+            <rect x="10" y="10" width="184" height="198" rx="10" stroke="#73815d" stroke-dasharray="3 4"/>
+            <path d="M18 169h167M20 180h40m-40 7h59m-59 7h49" stroke="#819066"/>
+            <circle cx="105" cy="96" r="48" stroke="#d2e28d" stroke-width="2"/>
+            <ellipse cx="105" cy="96" rx="21" ry="48" stroke="#d2e28d"/>
+            <path d="M57 96h96M68 68h74M68 124h74" stroke="#d2e28d"/>
+            <path d="M109 73l6 16 17 6-17 7-6 17-7-17-17-7 17-6z" fill="#d2e28d" stroke="#172d26" stroke-width="2"/>
+            <text x="22" y="38" fill="#ebefd4" font-size="11" font-family="monospace" letter-spacing="3">PATCH / V1</text>
+            <text x="88" y="193" fill="#d2e28d" font-size="10" font-family="monospace" letter-spacing="2">TESTNET</text>
+          </g>
+          <g transform="translate(240 86) rotate(14 60 87)" filter="url(#shadow)">
+            <rect width="129" height="182" rx="11" fill="#f1dfb2"/>
+            <rect x="7" y="7" width="115" height="168" rx="7" stroke="#87764d" stroke-dasharray="2 4"/>
+            <path d="M17 31h94m-94 7h82M17 147h93m-93 7h66" stroke="#95804f"/>
+            <circle cx="65" cy="92" r="43" stroke="#a54632" stroke-width="2"/>
+            <circle cx="65" cy="92" r="35" stroke="#a54632" stroke-dasharray="2 3"/>
+            <path d="m46 93 12 12 23-24" stroke="#a54632" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="23" y="24" fill="#5b4d33" font-size="8" font-family="monospace" letter-spacing="2">TWO STAMPS</text>
+            <text x="22" y="169" fill="#5b4d33" font-size="8" font-family="monospace" letter-spacing="1">MATCH THE BYTES</text>
+          </g>
+        </svg>
+      </div>
+      <div class="hero-foot"><span>PUBLIC PROOF</span><span>PRIVATE FILE</span><span>NO WALLET TO VERIFY</span></div>
+    </section>
+
+    <section class="lab" id="lab" aria-labelledby="lab-title">
+      <div class="section-title">
+        <div><p class="eyebrow"><span>02</span> INTERACTIVE VERIFIER</p><h2 id="lab-title">Open the passport.</h2></div>
+        <div class="specimen"><b>CASE NM–042</b><span>Fictional game patch</span></div>
+      </div>
+      <div class="layout">
+        <section class="panel inputs" aria-labelledby="inputs-title">
+          <p class="tag">01 / PICK A COPY</p>
+          <h3 id="inputs-title">One file, two versions</h3>
+          <p class="small">Both samples have exactly the same name. One refund-retry digit changed: <code>2</code> became <code>9</code>.</p>
+          <div class="samples">
+            <button id="original" class="sample" type="button" disabled><span class="disc" aria-hidden="true">A</span><span><b>Studio copy</b><small>Original · ready to compare</small></span><span class="slot-end" aria-hidden="true"></span></button>
+            <button id="reexport" class="sample" type="button" disabled><span class="disc other" aria-hidden="true">B</span><span><b>Re-exported copy</b><small>Same file name · one byte changed</small></span><span class="slot-end" aria-hidden="true"></span></button>
+          </div>
+          <div id="drop" class="drop">
+            <label for="patch-file">Choose or drop a local file</label>
+            <input id="patch-file" type="file" aria-label="Choose a local patch file" disabled>
+            <small>Up to 64 MiB. Its bytes stay in this browser.</small>
+          </div>
+          <div class="paper-strip">
+            <small>RELEASE FILE</small><code id="filename">night-market-042.patch</code>
+            <span><a href="./demo/original/night-market-042.patch" download>Download A</a> <a href="./demo/reexport/night-market-042.patch" download>Download B</a></span>
+          </div>
+        </section>
+        <section class="panel evidence" aria-labelledby="evidence-title">
+          <div class="proof-head"><div><p class="tag">02 / CHECK THE STAMPS</p><h3 id="evidence-title">Ledger evidence</h3></div><button class="outline" id="retry" type="button" disabled>Recheck Testnet</button></div>
+          <div id="verdict" class="result" role="status" aria-live="polite" data-state="checking">
+            <span class="result-icon" aria-hidden="true">···</span><div><b id="verdict-title">Reading Testnet proofs…</b><p id="verdict-detail">Two distinct demo role addresses must match the passport.</p></div>
+          </div>
+          <div class="stamps" role="list" aria-label="Two testnet attestations">
+            <article class="stamp" id="studio-stamp" data-state="checking" role="listitem">
+              <div class="stamp-title"><span class="stamp-symbol" aria-hidden="true">S</span><div><b>Studio · release</b><small data-role-status>Waiting for proof</small></div></div>
+              <code data-account>—</code>
+              <small class="ledger" data-ledger>—</small>
+              <a data-proof-link target="_blank" rel="noopener noreferrer" hidden>Open transaction</a>
+            </article>
+            <article class="stamp" id="tester-stamp" data-state="checking" role="listitem">
+              <div class="stamp-title"><span class="stamp-symbol" aria-hidden="true">T</span><div><b>Tester · witnessed</b><small data-role-status>Waiting for proof</small></div></div>
+              <code data-account>—</code>
+              <small class="ledger" data-ledger>—</small>
+              <a data-proof-link target="_blank" rel="noopener noreferrer" hidden>Open transaction</a>
+            </article>
+          </div>
+          <dl class="compare">
+            <div><dt>Passport SHA-256</dt><dd><code id="expected-digest">—</code></dd></div>
+            <div><dt id="local-label">Local SHA-256</dt><dd><code id="local-digest">Choose a file or sample</code></dd></div>
+          </dl>
+        </section>
+      </div>
+    </section>
+    <section class="protocol" id="protocol" aria-labelledby="protocol-title">
+      <p class="eyebrow"><span>03</span> TRUST MODEL</p>
+      <h2 id="protocol-title">What a stamp can prove.</h2>
+      <div class="principles">
+        <article><b>01 · Hash on device</b><p>Web Crypto digests local bytes. Your file, name and local result are not sent to Horizon. The two public transaction IDs are looked up independently of the selection.</p></article>
+        <article><b>02 · Read immutable history</b><p>Each successful Testnet <code>manage_data</code> operation must match its pinned source address, release, role, and digest. A current account value is not proof of a past stamp.</p></article>
+        <article><b>03 · Know the boundary</b><p>Two addresses, not two independent humans. Trust the manifest source and role addresses. Matching bytes are not a malware scan or a test report.</p></article>
+      </div>
+      <div class="protocol-links"><a href="./passport.json" download>Download demo passport JSON ↓</a><span>Testnet can reset. Missing history is not a file mismatch.</span></div>
+    </section>
+  </main>
+  <footer class="wrap bottom"><span>PATCH PASSPORT · FULL ORBIT BUILD</span><span>Testnet only. No real assets.</span></footer>
+  <noscript><p class="wrap">JavaScript is required to hash files and verify the ledger.</p></noscript>
+</body>
+</html>
